@@ -1,0 +1,18 @@
+
+--- Payment Processing Started ---
+Row 2: P101 processed
+Row 3: P102 processed
+Row 4: ERROR - Payment P103: amount is not numeric
+Row 5: P104 processed
+Row 6: P105 processed
+Row 7: ERROR - Payment P106: amount must be positive
+Row 8: P107 processed
+Row 9: P108 processed
+Row 10: P109 processed
+Row 11: P110 processed
+Row 12: P111 processed
+Row 13: P112 processed
+Row 14: P113 processed
+Row 15: P114 processed
+Row 16: P115 processed
+--- Payment Processing Finished ---
